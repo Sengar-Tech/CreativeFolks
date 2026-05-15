@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="60" viewBox="0 0 220 60" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Vantage Spaces Design logo</title>
+  <desc id="logoDesc">Stylized V logo for Vantage Spaces Design interior and architect</desc>
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e74c3c"/>
+      <stop offset="100%" stop-color="#2c3e50"/>
+    </linearGradient>
+  </defs>
+  <path d="M20 50 L20 10 L30 10 L44 34 L58 10 L68 10 L68 50 L56 50 L56 22 L44 50 L32 22 L32 50 Z" fill="url(#logoGrad)"/>
+  <circle cx="82" cy="30" r="12" fill="#2c3e50" opacity="0.15"/>
+</svg>

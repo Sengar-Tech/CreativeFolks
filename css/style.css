@@ -38,9 +38,34 @@ body {
     height: 70px;
 }
 
-.logo h2 {
-    color: #2c3e50;
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 12px;
+}
+
+.logo-title {
+    font-size: 1.15rem;
     font-weight: 700;
+    color: #2c3e50;
+    letter-spacing: 0.02em;
+}
+
+.logo-subtitle {
+    font-size: 0.82rem;
+    color: #777;
+    line-height: 1.2;
+}
+
+.logo-image {
+    max-height: 45px;
+    width: auto;
+    display: block;
 }
 
 .nav-menu {
@@ -465,6 +490,30 @@ body {
     padding-top: 20px;
     border-top: 1px solid #34495e;
     color: #bdc3c7;
+}
+
+/* WhatsApp Floating Button */
+.whatsapp-btn {
+    position: fixed;
+    bottom: 24px;
+    right: 24px;
+    width: 60px;
+    height: 60px;
+    background: #25d366;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+    z-index: 1000;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.whatsapp-btn:hover {
+    background: #128c7e;
+    transform: scale(1.05);
 }
 
 /* Responsive Design */
